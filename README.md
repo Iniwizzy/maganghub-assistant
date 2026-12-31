@@ -2,9 +2,9 @@
 
 Ekstensi browser untuk peserta magang MagangHub: tulis laporan harian dari 1 kalimat dengan AI (Gemini, atau model lain lewat OpenRouter), isi ke form dengan 1 klik, dan dapat pengingat lewat notifikasi browser dan WhatsApp.
 
-**[Pasang di Edge (Microsoft Edge Add-ons)](https://microsoftedge.microsoft.com/addons/detail/peknndhcccnefhjjafddhchdihemhkca)** · **[Download untuk Chrome (zip v1.1.0, 45,7 KB)](https://github.com/Iniwizzy/maganghub-assistant/releases/latest/download/maganghub-assistant-v1.1.0.zip)** · [Panduan pasang](PANDUAN-PASANG.md) · [Halaman download](https://iniwizzy.github.io/maganghub-assistant/)
+**[Pasang di Edge (Microsoft Edge Add-ons)](https://microsoftedge.microsoft.com/addons/detail/peknndhcccnefhjjafddhchdihemhkca)** · **[Download untuk Chrome (zip v1.1.1, 45,8 KB)](https://github.com/Iniwizzy/maganghub-assistant/releases/latest/download/maganghub-assistant-v1.1.1.zip)** · [Panduan pasang](PANDUAN-PASANG.md) · [Halaman web](https://iniwizzy.github.io/maganghub-assistant/)
 
-> **Edge:** pasang dari [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/peknndhcccnefhjjafddhchdihemhkca), tanpa Developer mode, update otomatis. **Chrome:** belum ada di Chrome Web Store, jadi pasang manual dengan langkah di bawah. Khusus laptop/PC.
+> **Edge:** pasang dari [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/peknndhcccnefhjjafddhchdihemhkca), tanpa Developer mode, update otomatis. **Chrome:** belum ada di Chrome Web Store, jadi pasang manual dengan langkah di bawah. **HP Android:** pakai aplikasi Edge, menu → Ekstensi → cari MagangHub Assistant (masih beta).
 
 ## Pasang manual (Chrome)
 
@@ -15,10 +15,10 @@ Ekstensi browser untuk peserta magang MagangHub: tulis laporan harian dari 1 kal
 
 Langkah lengkap, cara update, pindah ke versi toko, dan masalah umum ada di [PANDUAN-PASANG.md](PANDUAN-PASANG.md).
 
-SHA-256 `maganghub-assistant-v1.1.0.zip`:
+SHA-256 `maganghub-assistant-v1.1.1.zip`:
 
 ```
-c6ebbbdb517954461080aea5adf7811497f37db3eacd9596a750ab176dde7993
+566271fc925346fd186715cb5d41d09c54cec3ab05d72d104c1756b6dd62b269
 ```
 
 ## Privasi

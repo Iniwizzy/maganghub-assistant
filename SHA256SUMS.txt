@@ -1,1 +1,1 @@
-c6ebbbdb517954461080aea5adf7811497f37db3eacd9596a750ab176dde7993  maganghub-assistant-v1.1.0.zip
+566271fc925346fd186715cb5d41d09c54cec3ab05d72d104c1756b6dd62b269  maganghub-assistant-v1.1.1.zip

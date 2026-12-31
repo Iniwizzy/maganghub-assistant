@@ -1,32 +1,34 @@
-# Panduan pasang MagangHub Assistant v1.1.0
+# Panduan pasang MagangHub Assistant v1.1.1
 
 Ekstensi browser untuk peserta magang MagangHub: tulis laporan harian dari 1 kalimat dengan Gemini, isi ke form dengan 1 klik, dan dapat pengingat lewat notifikasi browser dan WhatsApp.
 
 > **Pakai Microsoft Edge?** Pasang langsung dari [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/peknndhcccnefhjjafddhchdihemhkca): klik **Get**, lalu **Add extension**. Tanpa Developer mode, dan versi baru masuk sendiri. Setelah itu lanjut ke [langkah 6](#6-atur-api-key-gemini-sekali-saja).
 >
 > Langkah 1–5 di bawah untuk **Google Chrome** (belum ada di Chrome Web Store), atau untuk Edge kalau kamu memilih pasang manual.
+>
+> **Pakai HP Android?** Di aplikasi Edge: menu → **Ekstensi** → cari **MagangHub Assistant** → **Dapatkan** → **Tambah**. Ekstensi di Edge Android masih beta. Setelah itu lanjut ke langkah 6.
 
 ## Yang dibutuhkan
 
-- Laptop atau PC dengan **Google Chrome** atau **Microsoft Edge** versi 116 ke atas (Windows, macOS, atau Linux). Tidak bisa dipasang di HP.
+- Laptop atau PC dengan **Google Chrome** atau **Microsoft Edge** versi 116 ke atas (Windows, macOS, atau Linux), atau HP Android dengan aplikasi **Microsoft Edge**.
 - Akun peserta di [monev.maganghub.kemnaker.go.id](https://monev.maganghub.kemnaker.go.id).
 - API key Gemini gratis dari Google AI Studio, atau akun OpenRouter (langkah 6).
 - Opsional: WhatsApp, untuk pengingat yang tetap masuk walau laptop mati.
 
 ## 1. Download
 
-Unduh **`maganghub-assistant-v1.1.0.zip`** (45,7 KB).
+Unduh **`maganghub-assistant-v1.1.1.zip`** (45,8 KB).
 
 Untuk memastikan file tidak berubah (opsional), cocokkan SHA-256-nya:
 
 ```
-c6ebbbdb517954461080aea5adf7811497f37db3eacd9596a750ab176dde7993
+566271fc925346fd186715cb5d41d09c54cec3ab05d72d104c1756b6dd62b269
 ```
 
 Di Windows, buka PowerShell di folder Downloads lalu jalankan:
 
 ```powershell
-Get-FileHash .\maganghub-assistant-v1.1.0.zip -Algorithm SHA256
+Get-FileHash .\maganghub-assistant-v1.1.1.zip -Algorithm SHA256
 ```
 
 ## 2. Ekstrak ke folder tetap
@@ -139,4 +141,4 @@ Kebijakan privasi lengkap: https://script.google.com/macros/s/AKfycbxAWKs0sjiFAL
 
 Ekstensi independen, **tidak berafiliasi dengan Kemnaker atau MagangHub**. Pastikan isi laporan sesuai dengan kegiatanmu yang sebenarnya sebelum dikirim.
 
-Dibuat oleh [@wwizzyyy](https://www.instagram.com/wwizzyyy/). Versi 1.1.0, dirilis 17 November 2026.
+Dibuat oleh [@wwizzyyy](https://www.instagram.com/wwizzyyy/). Versi 1.1.1, dirilis 31 Desember 2026.

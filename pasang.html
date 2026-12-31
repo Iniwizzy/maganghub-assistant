@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cara pasang MagangHub Assistant</title>
+<meta name="description" content="Langkah memasang MagangHub Assistant di Edge laptop, Edge HP Android, dan Chrome laptop, lengkap dengan pengaturan AI, pengingat WhatsApp, dan solusi masalah umum.">
+<meta name="theme-color" content="#1d5fd6">
+<link rel="canonical" href="https://iniwizzy.github.io/maganghub-assistant/pasang.html">
+<link rel="icon" href="logo.png">
+<meta property="og:title" content="Cara pasang MagangHub Assistant">
+<meta property="og:description" content="Edge di laptop, Edge di HP Android, atau Chrome di laptop.">
+<meta property="og:image" content="https://iniwizzy.github.io/maganghub-assistant/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,400..900&display=swap">
+<style>
+  :root {
+    --biru: #1d5fd6; --kuning: #f6b60b; --kuning-tinta: #2b1d00;
+    --latar: #fff; --tinta: #101a33; --tinta2: #43506b; --garis: #d5deee; --lembut: #edf3fd; --tautan: #1d5fd6;
+    --huruf: 'Archivo', 'Segoe UI', system-ui, sans-serif;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --latar: #0b1430; --tinta: #eef3ff; --tinta2: #b4c1dd; --garis: #263560; --lembut: #13204a; --tautan: #8fb4ff; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 24px; }
+  body { margin: 0; background: var(--latar); color: var(--tinta); font: 400 17px/1.6 var(--huruf); }
+  a { color: var(--tautan); text-underline-offset: 3px; }
+  :focus-visible { outline: 3px solid var(--kuning); outline-offset: 3px; border-radius: 4px; }
+  .lebar { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+
+  .atas { background: var(--biru); color: #fff; padding: 26px 0 44px; }
+  .atas a { color: #fff; }
+  .merk { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; text-decoration: none; letter-spacing: -.01em; }
+  .merk img { width: 34px; height: 34px; border-radius: 9px; }
+  h1 { margin: 44px 0 30px; font-size: clamp(58px, 12vw, 132px); line-height: .84; font-weight: 900; font-stretch: 62%; letter-spacing: -.02em; text-transform: uppercase; }
+  .pilih { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+  .pilih a { display: block; height: 100%; padding: 16px 20px 18px; border-radius: 14px; background: #164fb8; text-decoration: none; transition: background-color .16s ease; }
+  .pilih a:hover { background: #1243a0; }
+  .pilih strong { display: block; font-size: 20px; line-height: 1.25; letter-spacing: -.01em; }
+  .pilih span { color: #dfe9ff; font-size: 16px; }
+
+  .isi { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 56px; padding-top: 44px; padding-bottom: 72px; }
+  nav { position: sticky; top: 28px; align-self: start; font-size: 16px; }
+  nav ul { margin: 0; padding: 0; list-style: none; }
+  nav a { display: block; padding: 5px 0; color: var(--tinta2); text-decoration: none; }
+  nav a:hover { color: var(--tautan); text-decoration: underline; }
+  article { max-width: 680px; }
+  section + section { margin-top: 52px; padding-top: 48px; border-top: 1px solid var(--garis); }
+  h2 { margin: 0 0 6px; font-size: 32px; line-height: 1.12; font-weight: 800; letter-spacing: -.02em; text-wrap: balance; }
+  h2 + p { margin-top: 0; color: var(--tinta2); }
+  p { margin: 0 0 14px; }
+  ol.urut { list-style: none; counter-reset: n; margin: 22px 0; padding: 0; }
+  ol.urut > li { counter-increment: n; position: relative; padding: 0 0 20px 54px; }
+  ol.urut > li::before { content: counter(n); position: absolute; left: 0; top: -5px; width: 34px; font-size: 36px; line-height: 1; font-weight: 900; font-stretch: 62%; color: var(--tautan); }
+  ol.urut strong { font-weight: 700; }
+  ol.urut p { margin: 2px 0 0; color: var(--tinta2); }
+  .tombol { display: inline-flex; align-items: center; min-height: 54px; padding: 0 24px; border-radius: 13px; background: var(--kuning); color: var(--kuning-tinta); font-weight: 800; font-size: 18px; text-decoration: none; }
+  .tombol:hover { background: #ffc62e; }
+  .kecil { font-size: 15.5px; color: var(--tinta2); }
+  .awas { padding: 14px 18px; border-radius: 12px; background: var(--lembut); }
+  code { font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; font-size: .88em; background: var(--lembut); border-radius: 5px; padding: 2px 6px; overflow-wrap: anywhere; }
+  details { border-top: 1px solid var(--garis); }
+  details:last-of-type { border-bottom: 1px solid var(--garis); }
+  summary { cursor: pointer; padding: 15px 0; font-weight: 700; }
+  summary:hover { color: var(--tautan); }
+  details > div { padding: 0 0 18px; color: var(--tinta2); }
+  details ol { margin: 0 0 12px; padding-left: 22px; }
+  dl { margin: 0; } dt { font-weight: 700; color: var(--tinta); } dd { margin: 0 0 14px; }
+  .opsi { margin-top: 22px; } .opsi dt { font-size: 19px; } .opsi dd { color: var(--tinta2); margin-bottom: 18px; }
+  footer { border-top: 1px solid var(--garis); padding: 26px 0 44px; font-size: 15.5px; color: var(--tinta2); }
+  footer p { margin: 4px 0; }
+
+  @media (max-width: 860px) {
+    .lebar { padding: 0 18px; }
+    .atas { padding: 18px 0 26px; }
+    h1 { margin: 34px 0 22px; }
+    .pilih { grid-template-columns: 1fr; gap: 8px; }
+    .pilih a { padding: 13px 16px 14px; }
+    .isi { display: block; padding-top: 34px; }
+    nav { display: none; }
+    h2 { font-size: 28px; }
+    .tombol { width: 100%; justify-content: center; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="atas"><div class="lebar">
+  <a class="merk" href="./"><img src="logo.png" alt="" width="34" height="34"><span>MagangHub Assistant</span></a>
+  <h1>Cara pasang</h1>
+  <ul class="pilih">
+    <li><a href="#edge"><strong>Edge di laptop</strong><span>Dari toko, paling cepat</span></a></li>
+    <li><a href="#hp"><strong>Edge di HP Android</strong><span>Dari menu Ekstensi</span></a></li>
+    <li><a href="#chrome"><strong>Chrome di laptop</strong><span>Pasang manual dari zip</span></a></li>
+  </ul>
+</div></header>
+
+<div class="lebar isi">
+  <nav aria-label="Isi halaman"><ul>
+    <li><a href="#edge">Edge di laptop</a></li>
+    <li><a href="#hp">Edge di HP Android</a></li>
+    <li><a href="#chrome">Chrome di laptop</a></li>
+    <li><a href="#ai">Hubungkan AI</a></li>
+    <li><a href="#harian">Pakai setiap hari</a></li>
+    <li><a href="#pengingat">Pengingat</a></li>
+    <li><a href="#bantuan">Bantuan</a></li>
+  </ul></nav>
+
+  <article>
+    <section id="edge">
+      <h2>Edge di laptop</h2>
+      <p>Versi baru masuk sendiri, jadi cukup pasang sekali.</p>
+      <ol class="urut">
+        <li><strong>Buka halamannya di Microsoft Edge Add-ons</strong><p>Klik <em>Get</em> atau <em>Dapatkan</em>, lalu <em>Add extension</em> atau <em>Tambahkan ekstensi</em>.</p></li>
+        <li><strong>Sematkan ikonnya</strong><p>Klik ikon puzzle di toolbar, lalu ikon mata atau pin di samping MagangHub Assistant.</p></li>
+        <li><strong>Hubungkan AI</strong><p>Lanjut ke <a href="#ai">langkah berikutnya</a>. Ini cukup sekali.</p></li>
+      </ol>
+      <a class="tombol" href="https://microsoftedge.microsoft.com/addons/detail/peknndhcccnefhjjafddhchdihemhkca" rel="noopener">Pasang di Edge</a>
+    </section>
+
+    <section id="hp">
+      <h2>Edge di HP Android</h2>
+      <p>Ekstensi di Edge Android masih beta. Kalau menunya belum ada, perbarui dulu aplikasi Edge.</p>
+      <ol class="urut">
+        <li><strong>Buka menu Ekstensi</strong><p>Di aplikasi Edge, ketuk menu di bawah layar, lalu <em>Ekstensi</em>.</p></li>
+        <li><strong>Cari “MagangHub Assistant”</strong><p>Ketuk <em>Dapatkan</em>.</p></li>
+        <li><strong>Ketuk Tambah</strong><p>Ekstensi langsung terpasang. Buka lagi menu <em>Ekstensi</em> untuk memakainya.</p></li>
+        <li><strong>Hubungkan AI</strong><p>Lanjut ke <a href="#ai">langkah berikutnya</a>.</p></li>
+      </ol>
+      <p class="kecil">Chrome di HP dan iPhone belum bisa memakai ekstensi ini.</p>
+    </section>
+
+    <section id="chrome">
+      <h2>Chrome di laptop</h2>
+      <p>Belum ada di Chrome Web Store, jadi pasangnya manual. Butuh Chrome 116 ke atas.</p>
+      <p><a class="tombol" href="maganghub-assistant-v1.1.1.zip" download>Unduh zip v1.1.1</a></p>
+      <p class="kecil">45,8 KB, dirilis 31 Desember 2026.</p>
+      <ol class="urut">
+        <li><strong>Ekstrak zip-nya</strong><p>Di Windows: klik kanan, lalu pilih <em>Extract All</em>. Simpan di folder tetap, misalnya <code>Documents\MagangHub Assistant</code>.</p></li>
+        <li><strong>Buka halaman ekstensi</strong><p>Ketik <code>chrome://extensions</code> di address bar.</p></li>
+        <li><strong>Nyalakan Developer mode</strong><p>Sakelarnya di kanan atas. Di Chrome berbahasa Indonesia namanya kurang lebih <em>Mode pengembang</em>.</p></li>
+        <li><strong>Klik Load unpacked</strong><p>Pilih folder yang di dalamnya langsung ada <code>manifest.json</code>.</p></li>
+        <li><strong>Sematkan ikonnya</strong><p>Klik ikon puzzle di toolbar, lalu ikon pin.</p></li>
+      </ol>
+      <p class="awas"><strong>Jangan hapus atau pindahkan folder itu.</strong> Chrome menjalankan ekstensi langsung dari sana.</p>
+    </section>
+
+    <section id="ai">
+      <h2>Hubungkan AI</h2>
+      <p>Pilih salah satu, cukup sekali. Buka ekstensi, lalu tab <em>Pengaturan</em>.</p>
+      <dl class="opsi">
+        <dt>Gemini</dt><dd>Buat API key gratis di <a href="https://aistudio.google.com/apikey" rel="noopener">aistudio.google.com/apikey</a>, tempel di ekstensi, lalu klik <em>Simpan &amp; tes koneksi</em>.</dd>
+        <dt>OpenRouter</dt><dd>Pilih <em>OpenRouter</em>, klik <em>Hubungkan OpenRouter</em>, lalu login. Tidak perlu menyalin key, dan ada model gratis.</dd>
+      </dl>
+    </section>
+
+    <section id="harian">
+      <h2>Pakai setiap hari</h2>
+      <ol class="urut">
+        <li><strong>Buka form laporan hari ini</strong><p>Login ke monev.maganghub.kemnaker.go.id seperti biasa.</p></li>
+        <li><strong>Tulis satu kalimat</strong><p>Di tab <em>Laporan</em>, ceritakan kegiatanmu, lalu klik <em>Buat laporan dengan AI</em>.</p></li>
+        <li><strong>Periksa, lalu isi ke form</strong><p>Edit seperlunya, lalu klik <em>Isi ke form MagangHub</em>.</p></li>
+        <li><strong>Kirim sendiri</strong><p>Baca ulang, centang pernyataan, lalu klik <em>Simpan dan Kirim</em>. Ekstensi tidak pernah mengirim laporan untukmu.</p></li>
+      </ol>
+    </section>
+
+    <section id="pengingat">
+      <h2>Pengingat</h2>
+      <p>Atur jam dan harinya di tab <em>Pengingat</em>. Pengingat berhenti sendiri setelah laporan hari itu terkirim.</p>
+      <p><strong>Notifikasi browser</strong> muncul selama browser terbuka.</p>
+      <p><strong>WhatsApp</strong> tetap masuk walau laptop mati. Klik <em>Hubungkan WhatsApp</em>, lalu kirim pesan DAFTAR yang muncul. Balas <em>sudah</em> untuk berhenti hari itu, <em>STOP</em> untuk berhenti total, dan <em>MULAI</em> untuk menyalakan lagi.</p>
+    </section>
+
+    <section id="bantuan">
+      <h2>Bantuan</h2>
+      <p>Yang paling sering ditanyakan setelah pasang.</p>
+      <details>
+        <summary>Update ke versi baru</summary>
+        <div><p>Versi dari toko Edge update sendiri. Untuk yang dipasang manual:</p><ol><li>Unduh zip versi baru.</li><li>Ekstrak ke <strong>folder yang sama</strong> dan timpa file lama, supaya pengaturan dan sambungan WhatsApp tidak hilang.</li><li>Di halaman ekstensi, klik tombol muat ulang di kartu MagangHub Assistant.</li></ol></div>
+      </details>
+      <details>
+        <summary>Pindah dari pasang manual ke versi toko Edge</summary>
+        <div><ol><li>Kalau WhatsApp terhubung: tab <em>Pengingat</em>, lalu <em>Putuskan dan hapus nomor dari server</em>.</li><li>Hapus versi manual (<em>Remove</em>) dan foldernya.</li><li><a href="https://microsoftedge.microsoft.com/addons/detail/peknndhcccnefhjjafddhchdihemhkca" rel="noopener">Pasang dari toko Edge</a>, lalu hubungkan AI dan WhatsApp lagi.</li></ol><p>Jangan pasang dua versi sekaligus, karena pengingatnya bisa dobel.</p></div>
+      </details>
+      <details>
+        <summary>Masalah umum</summary>
+        <div><dl>
+          <dt>“Manifest file is missing or unreadable”</dt><dd>Folder yang dipilih salah. Pilih folder yang langsung berisi <code>manifest.json</code>.</dd>
+          <dt>Ekstensi error setelah foldernya dipindah</dt><dd>Ekstrak lagi ke folder semula, lalu klik muat ulang di halaman ekstensi.</dd>
+          <dt>Ada peringatan soal mode pengembang</dt><dd>Itu biasa untuk ekstensi yang dipasang manual. Tutup saja, jangan pilih menonaktifkan.</dd>
+          <dt>Tes koneksi Gemini gagal</dt><dd>Salin ulang API key. Kalau pesannya soal kuota atau model sibuk, pilih <em>Hemat</em> atau tunggu sebentar.</dd>
+          <dt><em>Isi ke form</em> tidak mengisi</dt><dd>Pastikan form laporan hari ini terbuka di tab aktif, atau pakai tombol <em>Salin</em>.</dd>
+          <dt>Notifikasi tidak muncul</dt><dd>Izinkan notifikasi untuk browser di pengaturan sistem.</dd>
+        </dl></div>
+      </details>
+      <details>
+        <summary>Cek keaslian zip (SHA-256)</summary>
+        <div><p><code>566271fc925346fd186715cb5d41d09c54cec3ab05d72d104c1756b6dd62b269</code></p><p>Di PowerShell: <code>Get-FileHash .\maganghub-assistant-v1.1.1.zip -Algorithm SHA256</code></p></div>
+      </details>
+      <details>
+        <summary>Data apa yang disimpan?</summary>
+        <div><p>API key, key OpenRouter, dan teks laporan disimpan di browser-mu. Teks aktivitas hanya dikirim ke penyedia AI yang kamu pilih saat kamu menekan <em>Buat laporan dengan AI</em>. Nomor WhatsApp hanya disimpan kalau kamu menghubungkannya, dan bisa dihapus kapan saja. Ekstensi hanya berjalan di monev.maganghub.kemnaker.go.id.</p><p><a href="https://script.google.com/macros/s/AKfycbxAWKs0sjiFAL4atwmuKfHf1KgiOPyplGoEfVtnBrTnen7JtFloSUxN4flhgJOt1i_v5A/exec?page=privacy" rel="noopener">Baca kebijakan privasi lengkap</a></p></div>
+      </details>
+    </section>
+  </article>
+</div>
+
+<footer><div class="lebar">
+  <p>Ekstensi independen, tidak berafiliasi dengan Kemnaker atau MagangHub. Pastikan isi laporan sesuai kegiatanmu yang sebenarnya.</p>
+  <p>Dibuat oleh <a href="https://www.instagram.com/wwizzyyy/" rel="noopener">@wwizzyyy</a>. Versi 1.1.1.</p>
+</div></footer>
+</body>
+</html>
